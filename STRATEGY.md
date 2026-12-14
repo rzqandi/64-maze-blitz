@@ -69,3 +69,5 @@ independent deque BFS oracle found 0 mismatches.
 2. The deque's seen map must start all-wall: initializing it to zero
    leaves the padding border open, and BFS walks around the outside
    of the grid for a bogus shortcut.
+
+Revision 2026-12-14: avail-mask bitset BFS (~13% faster locally, 99 vs 115 ms on 128-maze suite) and process ALL .in files instead of only the first; fuzz 0 mismatches vs oracle.
