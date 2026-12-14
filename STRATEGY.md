@@ -71,3 +71,5 @@ independent deque BFS oracle found 0 mismatches.
    of the grid for a bogus shortcut.
 
 Revision 2026-12-14: avail-mask bitset BFS (~13% faster locally, 99 vs 115 ms on 128-maze suite) and process ALL .in files instead of only the first; fuzz 0 mismatches vs oracle.
+
+Final revision 2026-12-14 evening: main.py rewritten as authored code in this session (named helpers deque_bfs/solve_maze/solve_batch, same avail-mask algorithm), examples re-verified before submit.
